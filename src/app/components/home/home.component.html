@@ -1,0 +1,408 @@
+<!-- <div
+  class="flex justify-center bg-amber-400"
+  [ngStyle]="{
+    'background-image': 'url(/card/cardback.png)',
+    'background-size': 'cover',
+    'background-position': 'center',
+    'background-repeat': 'no-repeat'
+  }"
+> -->
+<div
+  class="flex justify-center bg-gray-400"
+  [ngStyle]="{
+    'background-image': 'url(/card/cardback.png)',
+    'background-size': 'cover',
+    'background-position': 'center',
+    'background-repeat': 'no-repeat'
+  }"
+>
+  <div
+    class="container flex flex-col w-full h-auto px-5 py-10 md:h-auto md:gap-0 md:p-10 md:flex-row"
+  >
+    <div
+      class="flex justify-center flex-1 w-full md:h-[60vh] items-center gap-1 flex-col text-center"
+    >
+      <img src="./logo.png" alt="" />
+      <h1 class="text-3xl font-extrabold uppercase text-mainColor md:text-5xl">
+        Discover Deliciousness
+      </h1>
+      <p
+        class="mb-2 text-lg font-bold text-center text-gray-700"
+        style="
+          letter-spacing: 0.5px;
+          text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+        "
+      >
+        Indulge In A Variety Of Exquisite Cuisines. Your Next Favorite Meal Is
+        Just A Click Away.
+      </p>
+
+      <button
+        routerLink="/menu"
+        class="flex items-center px-8 py-4 mx-auto text-white bg-orange-600 rounded-full shadow-md hover:bg-orange-700 focus:outline-none focus:ring-4 focus:ring-orange-400"
+      >
+        EXPLORE MENU
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-5 h-5 ml-2"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+          />
+        </svg>
+      </button>
+    </div>
+    <div class="relative flex items-center justify-center flex-1 md:p-10">
+      <div
+        class="md:rounded-full rounded-xl h-52 w-[100%] md:h-[90%] my-5"
+        style="
+          background: url('./hero/6.jpg');
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+        "
+      ></div>
+    </div>
+  </div>
+</div>
+
+<div class="flex justify-center">
+  <div
+    class="container md:flex-row flex-col mt-10 px-5 md:px-0 flex justify-center gap-5 md:mt-[-30px]"
+  >
+    <div class="party-card" [routerLink]="'/contact-us'">
+      <div class="party-card-top">SCHOOL EVENTS</div>
+      <p class="party-card-content">
+        Brightening students' experiences with wholesome food and exceptional
+        service.
+      </p>
+    </div>
+
+    <div class="party-card" [routerLink]="'/menu'">
+      <div class="party-card-top">WEDDINGS</div>
+      <p class="party-card-content">
+        Making your special day unforgettable with delicious and tailored menus.
+      </p>
+    </div>
+
+    <div class="party-card" [routerLink]="'/menu'">
+      <div class="party-card-top">PARTIES</div>
+      <p class="party-card-content">
+        Creating memorable parties with fresh food and expert service.
+      </p>
+    </div>
+
+    <!-- <div
+      class="flex flex-col items-center justify-center py-5 bg-white rounded-md shadow-sm md:w-1/5 shadow-mainColor"
+    >
+      <p class="text-4xl font-extrabold text-gray-800">15+</p>
+      <p class="text-gray-600">Schools Served</p>
+    </div>
+    <div
+      class="flex flex-col items-center justify-center py-5 bg-white rounded-md shadow-sm md:w-1/5 shadow-mainColor"
+    >
+      <p class="text-4xl font-extrabold text-gray-800">120+</p>
+      <p class="text-gray-600">Client Satisfaction</p>
+    </div>
+    <div
+      class="flex flex-col items-center justify-center py-5 bg-white rounded-md shadow-sm md:w-1/5 shadow-mainColor"
+    >
+      <p class="text-4xl font-extrabold text-gray-800">3+</p>
+      <p class="text-gray-600">Locations</p>
+    </div> -->
+  </div>
+</div>
+
+<!-- <app-info
+  title="WELCOME TO A2A SERVICES LTD"
+  description1="We are a family-run business with 15 years of experience delivering
+exceptional catering services to schools and private events across the
+London area."
+></app-info> -->
+
+<app-card
+  heading=" Why A2A SERVICES ?"
+  content=" A2A Services stands out because we bring 15 years of expertise in providing high-quality, nutritious meals tailored to meet the needs of
+      schools and private events across London. As a family-run business, we are deeply committed to delivering personalised service. Our experienced team, led by passionate
+      professionals, focuses on fresh, healthy ingredients to create menus that delight and nourish."
+  content1="We are committed to fostering inclusive food experiences that cater to every student. Our meals and snacks are thoughtfully crafted to ensure everyone feels welcomed and valued, offering great taste while aligning seamlessly with diverse tastes and dietary needs."
+  imageUrl="/hero/7.png"
+  imagePosition="left"
+  isButtonVisible="false"
+  buttonLink="/menu"
+  buttonText="ABOUT US"
+  color="bg-amber-200"
+></app-card>
+
+<app-card
+  heading="OUR PRODUCT CATEGORIES"
+  content=" Explore a diverse range of high-quality offerings designed to meet your
+      needs. From nutritious school meals and private event catering to
+      tailored menus for every occasion, our product categories focus on
+      delivering fresh, delicious, and healthy food options with exceptional
+      care and flexibility. Whether you’re looking for reliable catering
+      solutions or innovative menu choices, we have you covered."
+  imageUrl="/hero/8.jpg"
+  imagePosition="right"
+  isButtonVisible="false"
+  buttonLink="/menu"
+  buttonText="ABOUT US"
+  color="bg-lime-300"
+></app-card>
+
+<div class="flex justify-center p-5 mx-auto mt-20 bg-orange-200 md:p-10">
+  <section class="container">
+    <div class="mb-8 text-center">
+      <h2 class="mb-2 text-2xl uppercase text-mainColor md:text-3xl">
+        OUR SERVICES
+      </h2>
+      <p class="mt-5 text-xl text-center text-gray-500">
+        WE CAN HELP YOU WITH ANYTHING REGARDING SERVICES AND FOODS.
+      </p>
+    </div>
+
+    <div class="grid justify-center grid-cols-1 gap-6 md:grid-cols-3">
+      <div class="p-6 text-center bg-white rounded-lg">
+        <div class="py-3 text-lg font-bold text-white bg-gray-800 rounded-t-md">
+          SCHOOL EVENTS
+        </div>
+        <p class="mt-4 mb-2 text-gray-600">
+          Brightening students' experiences with wholesome food and exceptional
+          service.
+        </p>
+      </div>
+
+      <div class="p-6 text-center bg-white rounded-lg">
+        <div class="py-3 text-lg font-bold text-white bg-gray-800 rounded-t-md">
+          WEDDINGS
+        </div>
+        <p class="mt-4 mb-2 text-gray-600">
+          Making your special day unforgettable with delicious and tailored
+          menus.
+        </p>
+      </div>
+
+      <div class="p-6 text-center bg-white rounded-lg">
+        <div class="py-3 text-lg font-bold text-white bg-gray-800 rounded-t-md">
+          PARTIES
+        </div>
+        <p class="mt-4 mb-2 text-gray-600">
+          Creating memorable parties with fresh food and expert service.
+        </p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<app-card
+  heading="OUR STORY"
+  content=" Founded with a passion for great food and exceptional service, A2A
+      Services is a family-run business with over 15 years of experience. We
+      specialize in delivering fresh, nutritious, and high-quality meals,
+      tailored to schools and events across London. Our commitment to care,
+      quality, and reliability drives everything we do."
+  imageUrl="/hero/9.jpg"
+  imagePosition="left"
+  isButtonVisible="false"
+  buttonLink="/menu"
+  buttonText="ABOUT US"
+  color="bg-yellow-200"
+></app-card>
+
+<app-card
+  heading="MENU TRAILS"
+  content=" Experience our delicious offerings firsthand with our tailored menu
+      trials. We provide a variety of fresh, nutritious, and carefully crafted
+      dishes, allowing you to sample the quality and taste that sets us apart.
+      Perfect for schools and events looking to explore our catering solutions
+      before committing."
+  imageUrl="/hero/10.jpg"
+  imagePosition="right"
+  isButtonVisible="false"
+  buttonLink="/menu"
+  buttonText="ABOUT US"
+  color="bg-green-200"
+></app-card>
+
+<app-card
+  heading="EXPENSIVE PRODUCT RANGE"
+  content="Discover our premium product range, crafted with the finest ingredients
+      and exceptional attention to detail. Designed for those seeking luxury
+      and superior quality, our offerings include gourmet meals and exclusive
+      catering options that deliver an unforgettable culinary experience for
+      every occasion."
+  imageUrl="/hero/11.jpg"
+  imagePosition="left"
+  isButtonVisible="false"
+  buttonLink="/menu"
+  buttonText="EXPLORE MENU"
+  color="bg-orange-200"
+></app-card>
+
+<app-card
+  heading="OUR HEAD PASTRY CHEF"
+  content=" Get to know the creative genius behind our delightful desserts and baked goods.  
+  With years of experience and a passion for perfection, our Head Pastry Chef  
+  expertly crafts exquisite pastries, cakes, and treats using the finest ingredients.  
+  Their dedication to quality and artistry ensures every bite is a masterpiece."
+  imageUrl="/hero/12.png"
+  imagePosition="right"
+  isButtonVisible="false"
+  buttonLink="/menu"
+  buttonText="EXPLORE EXPERTS"
+  color="bg-yellow-200"
+></app-card>
+
+<div class="flex justify-center p-5 mx-auto mt-20 bg-green-300 md:p-10">
+  <section class="container rounded-lg">
+    <div class="container mx-auto text-center">
+      <h2 class="mb-2 text-2xl uppercase text-mainColor md:text-3xl">
+        Our Gallery
+      </h2>
+      <p class="mt-5 text-xl text-center text-gray-500">
+        Explore moments we've captured from our services and events.
+      </p>
+
+      <div
+        class="grid grid-cols-1 gap-6 mt-5 md:mx-5 md:grid-cols-2 lg:grid-cols-3"
+      >
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery1.jpg"
+            alt="Gallery Image 1"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery2.jpg"
+            alt="Gallery Image 2"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery3.jpg"
+            alt="Gallery Image 3"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+
+        <!-- @if (images$ | async; as images) {
+          @if(isFullGallery){
+            @for (image of images; track image.name) {
+              <div class="overflow-hidden rounded-lg shadow-lg">
+                <img
+                  [src]="image.url"
+                  alt="Gallery Image 1"
+                  class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+                />
+              </div>
+            }
+          }
+        } -->
+
+        @for (image of visibleImages; track image.name) {
+        <div class="overflow-hidden rounded-lg shadow-lg" [@fadeInAnimation]>
+          <img
+            [src]="image.url"
+            alt="Gallery Image"
+            class="object-cover w-full h-64"
+          />
+        </div>
+        }
+      </div>
+      <div class="flex justify-center gap-1 mt-12">
+        <button
+          [routerLink]="'/gallery'"
+          class="px-6 py-3 text-white rounded-full shadow-md w-28"
+          [class]="
+            currentPage == totalImages.length
+              ? 'bg-gray-600'
+              : 'bg-orange-600 hover:bg-orange-700'
+          "
+        >
+          More
+        </button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="flex justify-center my-20 bg-gray-300">
+  <div class="container w-full mx-auto">
+    <section class="p-5 py-12">
+      <div class="mb-8 text-center">
+        <h2 class="mb-2 text-2xl uppercase text-mainColor md:text-3xl">
+          WHAT OUR CLIENTS SAY
+        </h2>
+        <p class="mt-5 text-xl text-center text-gray-500">
+          Hear From Our Happy Clients Who Loved Our Services.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div class="p-6 bg-white rounded-lg shadow-md hover:shadow-xl">
+          <div class="flex items-center mb-4">
+            <img
+              src="./icon.png"
+              alt="Client 1"
+              class="mr-4 rounded-full w-14 h-14"
+            />
+            <div>
+              <h4 class="text-lg font-bold text-gray-800">Talha Khan</h4>
+              <p class="text-sm text-gray-500">First Lane ,LOS</p>
+            </div>
+          </div>
+          <p class="text-gray-600">
+            “The service was exceptional! The food was delicious, and our event
+            was a huge success. Highly recommended.”
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow-md hover:shadow-xl">
+          <div class="flex items-center mb-4">
+            <img
+              src="./icon2.png"
+              alt="Client 2"
+              class="mr-4 rounded-full w-14 h-14"
+            />
+            <div>
+              <h4 class="text-lg font-bold text-gray-800">Khatija Downer</h4>
+              <p class="text-sm text-gray-500">Los 02</p>
+            </div>
+          </div>
+          <p class="text-gray-600">
+            “They truly exceeded my expectations. The staff was professional,
+            and the entire experience was smooth.”
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow-md hover:shadow-xl">
+          <div class="flex items-center mb-4">
+            <img
+              src="./icon3.png"
+              alt="Client 3"
+              class="mr-4 rounded-full w-14 h-14"
+            />
+            <div>
+              <h4 class="text-lg font-bold text-gray-800">Steve Ward</h4>
+              <p class="text-sm text-gray-500">Second Lane,Los</p>
+            </div>
+          </div>
+          <p class="text-gray-600">
+            “Outstanding quality and service. Everyone at the wedding loved the
+            food. Thank you for making it perfect!”
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+<!-- <app-pay></app-pay> -->

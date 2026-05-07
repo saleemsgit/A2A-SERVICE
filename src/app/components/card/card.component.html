@@ -1,0 +1,125 @@
+ <div class="flex justify-center w-full mt-20"
+  [class]="color"
+  [ngStyle]="{
+    'background-image': 'url(/card/cardback.png)',
+    'background-size': 'cover', 
+    'background-position': 'center', 
+    'background-repeat': 'no-repeat' 
+  }"
+  >
+    <section
+      class="container flex flex-col w-full h-auto px-5 py-10 md:h-auto md:gap-0 md:p-10"
+      
+      [ngClass]="{'md:flex-row-reverse': imagePosition === 'right', 'md:flex-row': imagePosition === 'left'}"
+      
+    >
+      <!-- Image Section -->
+      <div class="relative flex items-center justify-center flex-1 md:p-8">
+        <div
+          class="md:rounded-full rounded-xl h-52 w-[100%] md:h-[90%] my-5"
+          [ngStyle]="{
+            'background-image': 'url(' + imageUrl + ')',
+            'background-size': 'cover',
+            'background-position': 'center',
+            'background-repeat': 'no-repeat'
+          }"
+        ></div>
+      </div>
+      <!-- <div class="relative flex items-center justify-center flex-1 md:p-10">
+        <img [src]="imageUrl" alt="">
+      </div> -->
+  
+      <!-- Text Content Section -->
+      <div
+        class="flex justify-center flex-1 w-full md:h-[60vh] items-center gap-1 flex-col text-center md:text-left"
+      >
+        <h1 class="mb-2 text-2xl font-bold uppercase text-mainColor md:text-3xl">
+          {{ heading }}
+        </h1>
+        <p class="mb-2 text-lg font-semibold text-justify text-gray-600 md:text-xl">
+          {{ content }}
+        </p>
+        <p class="mb-2 text-lg font-semibold text-justify text-gray-600 md:text-xl">
+          {{ content1 }}
+        </p>
+        <p class="mb-2 text-lg font-semibold text-justify text-gray-600 md:text-xl">
+          {{ content2 }}
+        </p>
+        <p class="mb-2 text-lg font-semibold text-justify text-gray-600 md:text-xl">
+          {{ content3 }}
+        </p>
+        @if (isButtonVisible=='true') {
+          <button
+          [routerLink]="buttonLink"
+          class="flex items-center px-8 py-4 mx-auto text-white bg-orange-600 rounded-full shadow-md hover:bg-orange-700 focus:outline-none focus:ring-4 focus:ring-orange-400"
+        >
+          {{ buttonText }}
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5 ml-2"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M17 8l4 4m0 0l-4 4m4-4H3"
+            />
+          </svg>
+        </button>
+        }
+        @if (isDownloadButtonVisiblePrimaries=='true') {
+          <!-- <a href="./primaries/primaries.pdf" download="primaries"> -->
+            <button
+            (click)="openDialogPrimaries()"
+          class="flex items-center px-8 py-4 mx-auto text-white bg-orange-600 rounded-full shadow-md hover:bg-orange-700 focus:outline-none focus:ring-4 focus:ring-orange-400"
+        >
+          {{ buttonText }}
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5 ml-2"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M17 8l4 4m0 0l-4 4m4-4H3"
+            />
+          </svg>
+        </button>
+          <!-- </a> -->
+        }
+        @if (isDownloadButtonVisibleSecondaries=='true') {
+          <!-- <a href="./primaries/primaries.pdf" download="primaries"> -->
+            <button
+            (click)="openDialog()"
+          class="flex items-center px-8 py-4 mx-auto text-white bg-orange-600 rounded-full shadow-md hover:bg-orange-700 focus:outline-none focus:ring-4 focus:ring-orange-400"
+        >
+          {{ buttonText }}
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5 ml-2"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M17 8l4 4m0 0l-4 4m4-4H3"
+            />
+          </svg>
+        </button>
+          <!-- </a> -->
+        }
+      </div>
+    </section>
+  </div>
+  
+  

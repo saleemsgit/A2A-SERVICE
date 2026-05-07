@@ -1,0 +1,145 @@
+
+<app-hero heading="Gallery" imageUrl="./about.jpg"></app-hero>
+
+<div class="flex justify-center px-5 pb-5 mx-auto mt-10 bg-white md:px-10">
+  <section class="container rounded-lg">
+    <div class="container mx-auto text-center">
+      <h2 class="mb-2 text-2xl uppercase text-mainColor md:text-3xl">
+        Our Gallery
+      </h2>
+      <p class="mt-5 text-xl text-center text-gray-500">
+        Explore moments we've captured from our services and events.
+      </p>
+
+      <!-- <div
+        class="grid grid-cols-1 gap-6 mt-5 md:mx-5 md:grid-cols-2 lg:grid-cols-3"
+      > -->
+      <div>
+        <!-- <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery1.jpg"
+            alt="Gallery Image 1"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery2.jpg"
+            alt="Gallery Image 2"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery3.jpg"
+            alt="Gallery Image 3"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery4.jpg"
+            alt="Gallery Image 4"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery5.jpg"
+            alt="Gallery Image 5"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div>
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <img
+            src="./gallery/Gallery6.jpg"
+            alt="Gallery Image 6"
+            class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+          />
+        </div> -->
+        <!-- @if (images$ | async; as images) {
+          @if(isFullGallery){
+            @for (image of images; track image.name) {
+              <div class="overflow-hidden rounded-lg shadow-lg">
+                <img
+                  [src]="image.url"
+                  alt="Gallery Image 1"
+                  class="object-cover w-full h-64 transition-transform duration-300 transform hover:scale-110"
+                />
+              </div>
+            }
+          }
+        } -->
+
+        <!-- @for (image of visibleImages; track image.name) {
+        <div class="overflow-hidden rounded-lg shadow-lg" [@fadeInAnimation]>
+          <img
+            [src]="image.url"
+            alt="Gallery Image"
+            class="object-cover w-full h-64"
+          />
+        </div>
+        } -->
+        <!-- @if (images$ | async; as images) {
+          @for (image of images; track image.id) {
+            <div class="overflow-hidden rounded-lg shadow-lg" [@fadeInAnimation]>
+              <img
+                [src]="image.url"
+                alt="Gallery Image"
+                class="object-cover w-full h-64"
+              />
+            </div>
+            }
+        } -->
+        <!-- image-gallery.component.html -->
+        @if (groupedImages$ | async; as groupedImages) {
+          @if (groupedImages) {
+            @for (item of groupedImages | keyvalue; track item.key) {
+              <h2 class="mt-6 text-xl font-bold underline uppercase">{{ item.key }}</h2> <!-- Category Title -->
+        
+              <div class="grid grid-cols-1 gap-6 mt-5 md:mx-5 md:grid-cols-2 lg:grid-cols-3">
+                @for (image of item.value; track image.id) {
+                  <div class="overflow-hidden rounded-lg shadow-lg" [@fadeInAnimation]>
+                    <img
+                      [src]="image.url"
+                      alt="Gallery Image"
+                      class="object-cover w-full h-64"
+                    />
+                  </div>
+                }
+              </div>
+            }
+          } @else {
+            <p>No images available.</p>
+          }
+        }
+        
+        
+      </div>
+      <!-- <div class="flex justify-center gap-1 mt-12">
+        <button
+          (click)="loadPreviousImages()"
+          class="px-6 py-3 text-white rounded-full shadow-md w-28"
+          [class]="
+            currentPage === 0
+              ? 'bg-gray-600'
+              : 'bg-orange-600 hover:bg-orange-700'
+          "
+        >
+          Back
+        </button>
+        <button
+          (click)="loadNextImages()"
+          class="px-6 py-3 text-white rounded-full shadow-md w-28"
+          [class]="
+            currentPage == totalImages.length
+              ? 'bg-gray-600'
+              : 'bg-orange-600 hover:bg-orange-700'
+          "
+        >
+          Next
+        </button>
+      </div> -->
+    </div>
+  </section>
+</div>

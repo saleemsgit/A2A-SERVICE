@@ -1,0 +1,404 @@
+<nav class="fixed top-0 z-[9999] w-full bg-white border-b border-gray-200">
+  <div
+    class="container flex flex-wrap items-center justify-between p-4 mx-auto"
+  >
+    <a class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img routerLink="/" src="./logo.png" class="h-10 cursor-pointer" alt="" />
+    </a>
+    <div class="flex space-x-3 rtl:space-x-reverse">
+      <div class="flex align-items-center justify-content-center max-md:hidden">
+        <!-- <a routerLink="/primaries"
+           class="px-4 py-2 font-medium text-center uppercase "
+           routerLinkActive="text-mainColor" [routerLinkActiveOptions]="{ exact: true }">
+           Primaries
+        </a> -->
+        <div class="relative px-4 py-2 font-medium text-center uppercase group">
+          <a
+            routerLink="/primaries"
+            class=""
+            routerLinkActive="text-mainColor"
+            [routerLinkActiveOptions]="{ exact: false }"
+          >
+            Primaries
+          </a>
+          <!-- Dropdown menu for Primaries -->
+          <div
+            class="absolute left-0 hidden w-40 mt-2 overflow-hidden bg-white rounded shadow-md group-hover:block"
+          >
+            <a
+              routerLink="primaries/how-we-work"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              How We Work
+            </a>
+            <a
+              routerLink="primaries/food-menus"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Food & Menus
+            </a>
+            <a
+              routerLink="primaries/termly-menus"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Termly Menus
+            </a>
+          </div>
+        </div>
+
+        <!-- <a
+          routerLink="/secondaries"
+          class="px-4 py-2 font-medium text-center uppercase"
+          routerLinkActive="text-mainColor"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Secondaries
+        </a>
+
+        <a
+          routerLink="/colleges"
+          class="px-4 py-2 font-medium text-center uppercase"
+          routerLinkActive="text-mainColor"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Colleges
+        </a>
+        <a
+          routerLink="/universities"
+          class="px-4 py-2 font-medium text-center uppercase"
+          routerLinkActive="text-mainColor"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Universities
+        </a>
+        <a
+          routerLink="/independent"
+          class="px-4 py-2 font-medium text-center uppercase"
+          routerLinkActive="text-mainColor"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Independent
+        </a>
+
+        <a
+          routerLink="/nutrition"
+          class="px-4 py-2 font-medium text-center uppercase"
+          routerLinkActive="text-mainColor"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Nutrition
+        </a> -->
+        <!-- Secondaries -->
+        <div class="relative px-4 py-2 font-medium text-center uppercase group">
+          <a
+            routerLink="/secondaries"
+            class=""
+            routerLinkActive="text-mainColor"
+            [routerLinkActiveOptions]="{ exact: false }"
+          >
+            Secondaries
+          </a>
+          <!-- Dropdown menu for Secondaries -->
+          <div
+            class="absolute left-0 hidden w-40 mt-2 overflow-hidden bg-white rounded shadow-md group-hover:block"
+          >
+            <a
+              routerLink="secondaries/how-we-work"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              How We Work
+            </a>
+            <a
+              routerLink="secondaries/food-menus"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Food & Menus
+            </a>
+            <a
+              routerLink="secondaries/termly-menus"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Termly Menus
+            </a>
+          </div>
+        </div>
+
+        <!-- Colleges -->
+        <div class="relative px-4 py-2 font-medium text-center uppercase group">
+          <a
+            routerLink="/colleges"
+            class=""
+            routerLinkActive="text-mainColor"
+            [routerLinkActiveOptions]="{ exact: false }"
+          >
+            Colleges
+          </a>
+          <!-- Dropdown menu for Colleges -->
+          <div
+            class="absolute left-0 hidden w-40 mt-2 overflow-hidden bg-white rounded shadow-md group-hover:block"
+          >
+            <a
+              routerLink="colleges/how-we-work"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              How We Work
+            </a>
+            <a
+              routerLink="colleges/food-menus"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Food & Menus
+            </a>
+          </div>
+        </div>
+
+        <!-- Universities -->
+        <div class="relative px-4 py-2 font-medium text-center uppercase group">
+          <a
+            routerLink="/universities"
+            class=""
+            routerLinkActive="text-mainColor"
+            [routerLinkActiveOptions]="{ exact: false }"
+          >
+            Universities
+          </a>
+          <!-- Dropdown menu for Universities -->
+          <div
+            class="absolute left-0 hidden w-40 mt-2 overflow-hidden bg-white rounded shadow-md group-hover:block"
+          >
+            <a
+              routerLink="universities/how-we-work"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              How We Work
+            </a>
+            <a
+              routerLink="universities/food-menus"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Food & Menus
+            </a>
+          </div>
+        </div>
+
+        <!-- Independent -->
+        <div class="relative px-4 py-2 font-medium text-center uppercase group">
+          <a
+            routerLink="/independent"
+            class=""
+            routerLinkActive="text-mainColor"
+            [routerLinkActiveOptions]="{ exact: false }"
+          >
+            Independent
+          </a>
+          <!-- Dropdown menu for Independent -->
+          <div
+            class="absolute left-0 hidden w-40 mt-2 overflow-hidden bg-white rounded shadow-md group-hover:block"
+          >
+            <a
+              routerLink="independent/how-we-work"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              How We Work
+            </a>
+            <a
+              routerLink="independent/food-menus"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Food & Menus
+            </a>
+          </div>
+        </div>
+
+        <!-- Nutrition -->
+        <div class="relative px-4 py-2 font-medium text-center uppercase group">
+          <a
+            routerLink="/nutrition"
+            class=""
+            routerLinkActive="text-mainColor"
+            [routerLinkActiveOptions]="{ exact: false }"
+          >
+            Nutrition
+          </a>
+          <!-- Dropdown menu for Nutrition -->
+          <div
+            class="absolute left-0 hidden w-40 mt-2 overflow-hidden bg-white rounded shadow-md group-hover:block"
+          >
+            <a
+              routerLink="nutrition/our-approach"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Our Approach
+            </a>
+            <a
+              routerLink="nutrition/allergen-aware"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Allergen Aware
+            </a>
+            <a
+              routerLink="nutrition/medical-diets"
+              class="block px-4 py-2 text-gray-800 hover:bg-gray-200"
+            >
+              Medical Diets
+            </a>
+          </div>
+        </div>
+
+        <div class="relative px-4 py-2 font-medium text-center uppercase group">
+          <a
+            routerLink="/menu"
+            class=""
+            routerLinkActive="text-mainColor"
+            [routerLinkActiveOptions]="{ exact: false }"
+          >
+            Catering Menu
+          </a>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        routerLink="/contact-us"
+        class="px-4 py-2 text-sm font-medium text-center border rounded-md border-mainColor text-mainColor"
+      >
+        INQUIRIES
+      </button>
+      <button
+        type="button"
+        routerLink="/payment"
+        class="px-4 py-2 text-sm font-medium text-center text-white uppercase border rounded-md border-mainColor bg-mainColor"
+      >
+        Payments
+      </button>
+      <button
+        (click)="toggle()"
+        data-collapse-toggle="navbar-sticky"
+        type="button"
+        class="inline-flex items-center justify-center w-10 h-10 p-2 text-sm text-gray-500 border rounded-lg"
+        aria-controls="navbar-sticky"
+        aria-expanded="false"
+      >
+        <span class="sr-only">Open main menu</span>
+        <svg
+          class="w-5 h-5"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 17 14"
+        >
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M1 1h15M1 7h15M1 13h15"
+          />
+        </svg>
+      </button>
+    </div>
+
+    <!-- <div
+      class="items-center justify-between w-full bg-opacity-0 md:flex md:w-auto md:order-1"
+      id="navbar-sticky"
+    > -->
+    <div
+      class="justify-between w-full bg-opacity-0 md:order-1"
+      id="navbar-sticky"
+    >
+      <ul
+        [class]="isShow ? 'flex' : 'hidden'"
+        [ngStyle]="{
+          'background-image': 'url(/card/cardback.png)',
+          'background-size': 'cover',
+          'background-position': 'center',
+          'background-repeat': 'no-repeat'
+        }"
+        class="flex-col items-center h-[90vh] gap-10 p-4 mt-4 overflow-y-auto font-medium rounded-lg bg-orange-200 rtl:space-x-reverse"
+      >
+        @for (navItem of navItems; track navItem.key) { @if
+        (navItem.subItems.length > 0) {
+        <li
+          class="group"
+          [class]="
+            navItem.name == 'Primaries' ||
+            navItem.name == 'Secondaries' ||
+            navItem.name == 'Colleges' ||
+            navItem.name == 'Universities' ||
+            navItem.name == 'Independent' ||
+            navItem.name == 'Nutrition'
+              ? 'md:hidden'
+              : ''
+          "
+        >
+          <button
+            id="dropdownNavbarLink"
+            class="flex items-center justify-between px-3 py-2 uppercase md:p-0"
+            routerLinkActive="text-mainColor"
+          >
+            <span
+              (click)="hide()"
+              routerLink="{{ navItem.path }}"
+              class="text-2xl"
+              >{{ navItem.name }}</span
+            >
+            <svg
+              (click)="toggleSubItem(navItem.key)"
+              class="w-2.5 h-2.5 ms-2.5 2xl:hidden"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 10 6"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="m1 1 4 4 4-4"
+              />
+            </svg>
+          </button>
+          <div
+            [class]="visibleKey == navItem.key ? 'block 2xl:hidden' : 'hidden'"
+            [ngStyle]="{
+              'background-image': 'url(/card/cardback.png)',
+              'background-size': 'cover',
+              'background-position': 'center',
+              'background-repeat': 'no-repeat'
+            }"
+            class="z-10 font-normal bg-gray-200 2xl:bg-white 2xl:divide-y 2xl:divide-gray-100 2xl:rounded-lg 2xl:shadow 2xl:absolute 2xl:group-hover:block"
+          >
+            <ul
+              class="w-56 py-2 text-sm text-gray-700"
+              aria-labelledby="dropdownNavbarLink"
+            >
+              @for (subItem of navItem.subItems; track subItem.key) {
+              <li>
+                <a
+                  (click)="hide()"
+                  routerLink="{{ subItem.path }}"
+                  class="block px-4 py-2 text-2xl uppercase hover:bg-gray-100"
+                  >{{ subItem.name }}</a
+                >
+              </li>
+              }
+            </ul>
+          </div>
+        </li>
+        }@else {
+        <li>
+          <a
+            (click)="hide()"
+            routerLink="{{ navItem.path }}"
+            class="block px-3 py-2 text-2xl uppercase md:bg-transparent md:p-0"
+            aria-current="page"
+            routerLinkActive="text-mainColor"
+            >{{ navItem.name }}</a
+          >
+        </li>
+        } }
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,50 @@
+<div 
+  class="max-w-sm h-96 rounded overflow-hidden shadow-lg bg-white flex flex-col"
+>
+  <!-- Image Container -->
+  <div 
+    class="w-full h-48 bg-cover bg-center"
+    [ngStyle]="{'background-image': 'url(' + image + ')'}"
+    [attr.alt]="topic"
+  ></div>
+
+  <!-- Content -->
+  <div class="px-6 py-4 flex-grow">
+    <h3 class="font-bold text-xl mb-2 truncate" title="{{ topic }}">
+      {{ topic }}
+    </h3>
+    <p 
+      class="text-gray-700 text-base line-clamp-3 overflow-hidden"
+      title="{{ description }}"
+    >
+      {{ description }}
+    </p>
+  </div>
+
+  <!-- Button -->
+  <div class="px-6 pb-4">
+    <button
+      (click)="toggleModal()"
+      class="mt-4 bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded"
+    >
+      Read More
+    </button>
+  </div>
+
+  <!-- Modal -->
+  <div
+    *ngIf="isModalOpen"
+    class="fixed inset-0 flex items-center justify-center z-50 bg-black bg-opacity-50"
+  >
+    <div class="bg-white rounded-lg max-w-md p-6 shadow-lg">
+      <h3 class="font-bold text-xl mb-4">{{ topic }}</h3>
+      <p class="text-gray-700">{{ fullDescription }}</p>
+      <button
+        (click)="toggleModal()"
+        class="mt-4 bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded"
+      >
+        Close
+      </button>
+    </div>
+  </div>
+</div>
